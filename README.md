@@ -57,3 +57,5 @@ Funcionalidades del menú
 7. Contar autos por marca en el historial de salidas (recursivo)
 8. Contar autos por color en el historial de salidas (recursivo)
 0. Salir
+
+Para el desarrollo de este proyecto se utilizaron herramientas de Inteligencia Artificial (como ChatGPT/DeepSeek) como apoyo en la generación de código base, estructuración de la lógica y redacción de la documentación. Todo el código fue revisado, compilado y probado por el autor.

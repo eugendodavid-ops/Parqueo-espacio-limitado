@@ -40,10 +40,10 @@ parqueo-espacio-limitado/
 Cómo compilar y ejecutar (Windows, PowerShell)
 
 Desde la raíz del proyecto:
-
+```
 javac -d out src\main\Main.java src\modelo\*.java src\estructuras\*.java src\logica\*.java
 java -cp out main.Main
-
+```
 Requiere JDK 17 o superior. Verifica con javac -version.
 
 Funcionalidades del menú

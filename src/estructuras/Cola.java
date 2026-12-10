@@ -20,7 +20,7 @@ public class Cola<T> {
         return d;
     }
 
-    public T frente() { return frente == null ? null : frente.dato; }
+    public T verFrente() { return frente == null ? null : frente.dato; }
     public boolean estaVacia() { return frente == null; }
     public int getTamanio() { return tamanio; }
 }

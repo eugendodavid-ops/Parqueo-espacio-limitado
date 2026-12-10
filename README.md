@@ -32,7 +32,8 @@ parqueo-espacio-limitado/
     ├── estructuras/
     │   ├── ListaEnlazada.java
     │   ├── Pila.java
-    │   └── Cola.java
+    │   ├── Cola.java
+    │   └── Nodo.java
     └── logica/
         ├── Parqueo.java
         └── Recursividad.java
